@@ -1,0 +1,72 @@
+
+# IoT Environment Monitor V3
+
+# Function 1: Check temperature
+
+def check_temperature(temperature):
+
+    if temperature > 40:
+        return "CRITICAL TEMPERATURE"
+
+    elif temperature > 30:
+        return "HIGH TEMPERATURE"
+
+    elif temperature < 10:
+        return "LOW TEMPERATURE"
+
+    else:
+        return "NORMAL TEMPERATURE"
+
+
+# Function 2: Check humidity
+
+def check_humidity(humidity):
+
+    if humidity > 80:
+        return "HIGH HUMIDITY"
+
+    else:
+        return "NORMAL HUMIDITY"
+
+
+# Function 3: Calculate average
+
+def calculate_average(readings):
+
+    return sum(readings) / len(readings)
+
+
+# Main program
+
+temperatures = []
+humidities = []
+
+for i in range(5):
+
+    print("\nSensor Reading", i + 1)
+
+    temperature = float(input("Enter temperature: "))
+    humidity = float(input("Enter humidity: "))
+
+    temperatures.append(temperature)
+    humidities.append(humidity)
+
+    print(check_temperature(temperature))
+    print(check_humidity(humidity))
+
+
+# Display final results
+
+print("\n========== FINAL RESULTS ==========")
+
+print("Temperature readings:", temperatures)
+print("Humidity readings:", humidities)
+
+average = calculate_average(temperatures)
+
+print("Average temperature:", average)
+
+print("Highest temperature:", max(temperatures))
+print("Lowest temperature:", min(temperatures))
+
+print("===================================")
