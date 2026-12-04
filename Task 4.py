@@ -6,8 +6,8 @@ if t > 40:
 elif t > 30:
     print("High temperature")
 else:
-        print("Normal")
+        print(" Temperature Normal")
 if h > 80:
         print("High Humidity")
 else:
-       print("Normal")
+       print(" Humidity Normal")
